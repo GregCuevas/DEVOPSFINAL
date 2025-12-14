@@ -1,0 +1,26 @@
+{
+  "name": "practica-devops-cicd",
+  "version": "1.0.0",
+  "description": "Aplicación Hola Mundo con CI/CD completo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --coverage",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "devops",
+    "cicd",
+    "docker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "nodemon": "^3.0.1"
+  }
+}
